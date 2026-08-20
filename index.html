@@ -1,15 +1,180 @@
-<!DOCTYPE html>
+html_content = """<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Redirecionar</title>
+    <title>Opções de Acesso</title>
+    <style>
+        :root {
+            --xbox-green: #107C10;
+            --bg-color: #121212;
+            --card-bg: #1E1E1E;
+            --text-main: #FFFFFF;
+            --text-muted: #B3B3B3;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            max-width: 1000px;
+            width: 100%;
+        }
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 25px;
+            flex: 1 1 300px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            border-top: 5px solid var(--xbox-green);
+            display: flex;
+            flex-direction: column;
+        }
+        .card h2 {
+            font-size: 1.2rem;
+            margin-top: 0;
+            color: var(--text-main);
+            border-bottom: 1px solid #333;
+            padding-bottom: 12px;
+        }
+        .card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 15px;
+        }
+        .card ul {
+            padding-left: 20px;
+            margin: 0;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        .card li {
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+        .info-section {
+            margin-top: 40px;
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #333;
+        }
+        .info-section h2 {
+            color: var(--xbox-green);
+            margin-top: 0;
+            font-size: 1.3rem;
+            border-bottom: 1px solid #333;
+            padding-bottom: 12px;
+        }
+        .info-section ul {
+            padding-left: 20px;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        .info-section li {
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+        .telegram-btn {
+            display: block;
+            width: 100%;
+            max-width: 350px;
+            margin: 40px auto 20px auto;
+            padding: 16px;
+            background-color: #2CA5E0;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: background 0.3s;
+        }
+        .telegram-btn:hover {
+            background-color: #2287b9;
+        }
+    </style>
 </head>
 <body>
 
-    <button onclick="window.location.href='https://t.me/cyber_wtxbot?start=start'">
-        Abrir Telegram
-    </button>
+<div class="container">
+    <div class="cards">
+        <div class="card">
+            <h2>🖥️ | VERSÃO PARA PC / EM SUA CONTA</h2>
+            <p>Instale e jogue direto pelo aplicativo oficial do Xbox no seu computador.</p>
+            <ul>
+                <li>Compatível com PC e Notebook (Windows).</li>
+                <li>Acesso completo ao catálogo Ultimate.</li>
+                <li>Jogue no seu perfil pessoal com suas próprias conquistas.</li>
+                <li>Saves na nuvem e sincronização de progresso automática.</li>
+                <li>EA Play, Rockstar, Ubisoft, Activision e Blizzard um por vez, multiusuário.</li>
+                <li>Multiplayer Online.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>☁️ | VERSÃO PARA NUVEM (TV, CELULAR, NAVEGADOR)</h2>
+            <p>Jogue os melhores títulos sem precisar de um console ou PC potente.</p>
+            <ul>
+                <li>Funciona em qualquer dispositivo via streaming.</li>
+                <li>Inclui EA Play, Ubisoft Connect, Activision e muito mais no acesso.</li>
+                <li>Acesso completo ao catálogo Ultimate por 30 dias.</li>
+                <li>Economize espaço: jogue sem instalar nada.</li>
+                <li>Multiplayer Online.</li>
+                <li>Não utiliza perfil pessoal para o progresso.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🕹️ | VERSÃO PARA CONSOLE</h2>
+            <p>Baixe os melhores jogos direto no seu Xbox com desempenho máximo.</p>
+            <ul>
+                <li>Compatível com consoles Xbox (One e Series X/S).</li>
+                <li>Jogue no perfil.</li>
+                <li>Acesso completo ao catálogo Ultimate por 30 dias.</li>
+                <li>Inclui EA Play, Ubisoft, Activision e todo o catálogo Ultimate.</li>
+                <li>Multiplayer Online.</li>
+                <li>Não utiliza perfil pessoal para o progresso.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="info-section">
+        <h2>📋 INFORMAÇÕES DO SERVIÇO</h2>
+        <ul>
+            <li>Este é um serviço de assinatura multiusuário, o que garante o melhor preço do mercado para você.</li>
+            <li>Acompanha tutorial simples e rápido para utilização, incluído vídeo de passo a passo.</li>
+            <li>Válido por 30 dias (1 Mês) de acordo com a opção adquirida.</li>
+            <li>Uso de xCloud, Console, EA Play, Rockstar, Ubisoft, Activision e Blizzard um por vez no acesso fornecido, em qualquer opção adquirida.</li>
+            <li>Suporte VIP: Atendimento disponível durante todo o período da garantia.</li>
+            <li>Não inclui benefícios Riot.</li>
+            <li>Todas as opções são multiacesso.</li>
+            <li>Proibida a revenda de acesso.</li>
+            <li>Verifique a elegibilidade do brinde no chat da sua compra.</li>
+        </ul>
+    </div>
+
+    <!-- Altere o link abaixo para o seu usuário do Telegram -->
+    <a href="https://t.me/SEU_USUARIO_AQUI" class="telegram-btn" target="_blank">Falar com o vendedor no Telegram</a>
+</div>
 
 </body>
 </html>
+"""
+
+with open("/mnt/data/anuncio_xbox.html", "w", encoding="utf-8") as f:
+    f.write(html_content)
+
+print("HTML created successfully.")
