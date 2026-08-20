@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -15,135 +16,236 @@
 
         body {
             font-family: Arial, Helvetica, sans-serif;
-            background: #0b0d0f;
-            color: #f2f2f2;
-            line-height: 1.6;
-            padding: 20px 12px 40px;
+            background:
+                radial-gradient(circle at top, #132d18 0%, #080b09 42%, #050605 100%);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px 12px 50px;
         }
 
         .container {
             width: 100%;
-            max-width: 720px;
+            max-width: 700px;
             margin: auto;
         }
 
+        /* HEADER */
+
         .header {
             text-align: center;
-            margin-bottom: 25px;
+            padding: 15px 10px 30px;
         }
 
-        .header h1 {
-            font-size: 28px;
+        .xbox-logo {
+            font-size: 42px;
             margin-bottom: 8px;
         }
 
+        .header h1 {
+            font-size: 32px;
+            font-weight: 900;
+            letter-spacing: -1px;
+            text-transform: uppercase;
+        }
+
+        .header h1 span {
+            color: #5cff75;
+        }
+
         .header p {
-            color: #aaa;
+            color: #9ca49e;
+            margin-top: 8px;
             font-size: 15px;
         }
 
+        /* CARDS */
+
         .card {
-            background: #15181c;
-            border: 1px solid #292e34;
-            border-radius: 16px;
+            position: relative;
+            background: linear-gradient(145deg, #111712, #0b0e0c);
+            border: 1px solid #26352a;
+            border-radius: 18px;
             padding: 22px;
             margin-bottom: 18px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.35);
         }
 
-        .card h2 {
-            font-size: 21px;
-            margin-bottom: 15px;
+        .card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: #4cff69;
         }
 
-        .card ul {
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 18px;
+        }
+
+        .card-title h2 {
+            font-size: 20px;
+            line-height: 1.25;
+            font-weight: 800;
+        }
+
+        .card-title p {
+            color: #89928b;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        .price {
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .price small {
+            display: block;
+            color: #89928b;
+            font-size: 11px;
+        }
+
+        .price strong {
+            display: block;
+            color: #5cff75;
+            font-size: 27px;
+            line-height: 1;
+            margin-top: 3px;
+        }
+
+        /* LISTA */
+
+        .features {
             list-style: none;
             margin-bottom: 20px;
         }
 
-        .card li {
-            margin: 8px 0;
-            color: #ddd;
+        .features li {
+            display: flex;
+            gap: 9px;
+            color: #d7ddd8;
+            font-size: 14px;
+            margin: 9px 0;
         }
 
         .check {
-            color: #5ee35e;
+            color: #5cff75;
             font-weight: bold;
+            flex-shrink: 0;
         }
+
+        .notice {
+            background: #0a0d0b;
+            border: 1px solid #202a23;
+            border-radius: 9px;
+            padding: 10px 12px;
+            color: #aeb6b0;
+            font-size: 12px;
+            margin-bottom: 18px;
+        }
+
+        /* BOTÃO */
 
         .button {
             display: block;
             width: 100%;
+            padding: 14px;
+            border-radius: 9px;
+            background: #4cff69;
+            color: #061008;
             text-align: center;
-            background: #229ed9;
-            color: white;
             text-decoration: none;
-            padding: 13px 18px;
-            border-radius: 10px;
-            font-weight: bold;
+            font-size: 14px;
+            font-weight: 900;
+            text-transform: uppercase;
             transition: 0.2s;
         }
 
         .button:hover {
-            background: #168ac1;
+            background: #70ff88;
             transform: translateY(-1px);
         }
 
+        /* DIVISÓRIA */
+
         .divider {
-            color: #555;
             text-align: center;
-            overflow: hidden;
-            white-space: nowrap;
+            color: #26332a;
             margin: 25px 0;
             font-size: 10px;
+            overflow: hidden;
+            white-space: nowrap;
         }
 
-        .info {
-            background: #111417;
-            border: 1px solid #292e34;
+        /* INFORMAÇÕES */
+
+        .info-card {
+            background: #0c100e;
+            border: 1px solid #202a23;
+            border-radius: 18px;
+            padding: 22px;
         }
 
-        .info h2 {
-            font-size: 20px;
-            margin-bottom: 16px;
+        .info-card h2 {
+            font-size: 19px;
+            margin-bottom: 18px;
         }
 
-        .info p {
-            color: #ccc;
+        .info-item {
+            color: #b9c0bb;
+            font-size: 13px;
             margin-bottom: 12px;
+            line-height: 1.5;
         }
 
-        .warning {
-            margin-top: 18px;
-            padding: 14px;
-            border-radius: 10px;
-            background: #1a1c20;
-            color: #bbb;
-            font-size: 14px;
+        .info-item strong {
+            color: #fff;
         }
 
         .footer {
             text-align: center;
-            color: #666;
-            font-size: 13px;
-            margin-top: 30px;
+            color: #59615b;
+            font-size: 11px;
+            margin-top: 25px;
         }
 
+        /* MOBILE */
+
         @media (max-width: 480px) {
+
             body {
-                padding: 15px 10px 30px;
+                padding: 12px 10px 35px;
+            }
+
+            .header h1 {
+                font-size: 27px;
             }
 
             .card {
                 padding: 18px;
             }
 
-            .header h1 {
+            .card-header {
+                align-items: center;
+            }
+
+            .card-title h2 {
+                font-size: 18px;
+            }
+
+            .price strong {
                 font-size: 24px;
             }
 
-            .card h2 {
-                font-size: 19px;
+            .features li {
+                font-size: 13px;
             }
         }
     </style>
@@ -153,32 +255,54 @@
 
 <div class="container">
 
-    <div class="header">
-        <h1>🎮 Game Pass Ultimate</h1>
-        <p>Escolha a versão ideal para você</p>
-    </div>
+    <!-- HEADER -->
+
+    <header class="header">
+        <div class="xbox-logo">🎮</div>
+
+        <h1>
+            GAME PASS <span>ULTIMATE</span>
+        </h1>
+
+        <p>
+            Escolha sua forma de jogar
+        </p>
+    </header>
 
 
     <!-- PC -->
 
     <div class="card">
 
-        <h2>🖥️ | VERSÃO PARA PC / EM SUA CONTA</h2>
+        <div class="card-header">
 
-        <ul>
-            <li><span class="check">✅</span> Compatível com PC e Notebook (Windows).</li>
-            <li><span class="check">✅</span> Acesso completo ao catálogo Ultimate.</li>
-            <li><span class="check">✅</span> Jogue no seu perfil pessoal com suas próprias conquistas.</li>
-            <li><span class="check">✅</span> Saves na nuvem e sincronização de progresso automática.</li>
-            <li><span class="check">✅</span> EA Play, Rockstar, Ubisoft, Activision e Blizzard um por vez, multiusuário.</li>
-            <li><span class="check">✅</span> Multiplayer Online.</li>
+            <div class="card-title">
+                <h2>🖥️ PC • MINHA CONTA</h2>
+                <p>Jogue diretamente no seu perfil</p>
+            </div>
+
+            <div class="price">
+                <small>30 DIAS</small>
+                <strong>R$15</strong>
+            </div>
+
+        </div>
+
+        <ul class="features">
+            <li><span class="check">✓</span> PC e Notebook com Windows</li>
+            <li><span class="check">✓</span> Catálogo completo do Game Pass Ultimate</li>
+            <li><span class="check">✓</span> Jogue no seu perfil</li>
+            <li><span class="check">✓</span> Suas conquistas e progresso</li>
+            <li><span class="check">✓</span> Saves na nuvem</li>
+            <li><span class="check">✓</span> EA Play, Rockstar, Ubisoft, Activision e Blizzard</li>
+            <li><span class="check">✓</span> Multiplayer Online</li>
         </ul>
 
         <a
             class="button"
-            href="https://t.me/cyber_wtx?text=Ol%C3%A1!%20Tenho%20interesse%20na%20vers%C3%A3o%20Game%20Pass%20Ultimate%20para%20PC%20/%20em%20minha%20conta.%20Pode%20me%20passar%20as%20op%C3%A7%C3%B5es%20e%20valores%3F"
+            href="https://t.me/cyber_wtx?text=Ol%C3%A1%2C%20quero%20o%20Game%20Pass%20PC%20-%20R%2415"
             target="_blank">
-            💬 QUERO ESSA VERSÃO
+            QUERO O PC • R$15
         </a>
 
     </div>
@@ -188,31 +312,38 @@
 
     <div class="card">
 
-        <h2>☁️ | VERSÃO PARA NUVEM</h2>
+        <div class="card-header">
 
-        <p style="color:#aaa; margin-bottom:15px;">
-            TV, celular e navegador
-        </p>
+            <div class="card-title">
+                <h2>☁️ NUVEM</h2>
+                <p>Jogue por streaming</p>
+            </div>
 
-        <ul>
-            <li><span class="check">✅</span> Funciona em qualquer dispositivo via streaming.</li>
-            <li><span class="check">✅</span> Inclui EA Play, Ubisoft Connect, Activision e muito mais no acesso.</li>
-            <li><span class="check">✅</span> Acesso completo ao catálogo Ultimate por 30 dias.</li>
-            <li><span class="check">✅</span> Economize espaço: jogue sem instalar nada.</li>
-            <li><span class="check">✅</span> Multiplayer Online.</li>
+            <div class="price">
+                <small>30 DIAS</small>
+                <strong>R$10</strong>
+            </div>
+
+        </div>
+
+        <ul class="features">
+            <li><span class="check">✓</span> TV, celular e navegador</li>
+            <li><span class="check">✓</span> Jogue via streaming</li>
+            <li><span class="check">✓</span> Catálogo completo do Game Pass Ultimate</li>
+            <li><span class="check">✓</span> EA Play, Ubisoft, Activision e muito mais</li>
+            <li><span class="check">✓</span> Não precisa instalar os jogos</li>
+            <li><span class="check">✓</span> Multiplayer Online</li>
         </ul>
 
-        <div class="warning">
+        <div class="notice">
             ⚠️ Não utiliza perfil pessoal para o progresso.
         </div>
 
-        <br>
-
         <a
             class="button"
-            href="https://t.me/cyber_wtx?text=Ol%C3%A1!%20Tenho%20interesse%20na%20vers%C3%A3o%20Game%20Pass%20Ultimate%20para%20Nuvem.%20Pode%20me%20passar%20as%20op%C3%A7%C3%B5es%20e%20valores%3F"
+            href="https://t.me/cyber_wtx?text=Ol%C3%A1%2C%20quero%20o%20Game%20Pass%20Nuvem%20-%20R%2410"
             target="_blank">
-            💬 QUERO ESSA VERSÃO
+            QUERO A NUVEM • R$10
         </a>
 
     </div>
@@ -222,93 +353,105 @@
 
     <div class="card">
 
-        <h2>🕹️ | VERSÃO PARA CONSOLE</h2>
+        <div class="card-header">
 
-        <ul>
-            <li><span class="check">✅</span> Compatível com consoles Xbox (One e Series X/S).</li>
-            <li><span class="check">✅</span> Jogue no perfil.</li>
-            <li><span class="check">✅</span> Acesso completo ao catálogo Ultimate por 30 dias.</li>
-            <li><span class="check">✅</span> Inclui EA Play, Ubisoft, Activision e todo o catálogo Ultimate.</li>
-            <li><span class="check">✅</span> Multiplayer Online.</li>
+            <div class="card-title">
+                <h2>🕹️ CONSOLE</h2>
+                <p>Para Xbox One e Series X/S</p>
+            </div>
+
+            <div class="price">
+                <small>30 DIAS</small>
+                <strong>R$10</strong>
+            </div>
+
+        </div>
+
+        <ul class="features">
+            <li><span class="check">✓</span> Xbox One e Series X/S</li>
+            <li><span class="check">✓</span> Catálogo completo do Game Pass Ultimate</li>
+            <li><span class="check">✓</span> Jogue no perfil</li>
+            <li><span class="check">✓</span> EA Play, Ubisoft e Activision</li>
+            <li><span class="check">✓</span> Multiplayer Online</li>
         </ul>
 
-        <div class="warning">
+        <div class="notice">
             ⚠️ Não utiliza perfil pessoal para o progresso.
         </div>
 
-        <br>
-
         <a
             class="button"
-            href="https://t.me/cyber_wtx?text=Ol%C3%A1!%20Tenho%20interesse%20na%20vers%C3%A3o%20Game%20Pass%20Ultimate%20para%20Console.%20Pode%20me%20passar%20as%20op%C3%A7%C3%B5es%20e%20valores%3F"
+            href="https://t.me/cyber_wtx?text=Ol%C3%A1%2C%20quero%20o%20Game%20Pass%20Console%20-%20R%2410"
             target="_blank">
-            💬 QUERO ESSA VERSÃO
+            QUERO O CONSOLE • R$10
         </a>
 
     </div>
 
 
+    <!-- DIVISÓRIA -->
+
     <div class="divider">
-        ▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️▪️
+        ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     </div>
 
 
     <!-- INFORMAÇÕES -->
 
-    <div class="card info">
+    <div class="info-card">
 
         <h2>📋 INFORMAÇÕES DO SERVIÇO</h2>
 
-        <p>
-            Este é um serviço de assinatura multiusuário, o que garante
-            o melhor preço do mercado para você.
-        </p>
+        <div class="info-item">
+            Este é um serviço de assinatura <strong>multiusuário</strong>,
+            garantindo um preço mais acessível.
+        </div>
 
-        <p>
-            Acompanha tutorial simples e rápido para utilização,
-            incluído vídeo de passo a passo.
-        </p>
+        <div class="info-item">
+            <strong>📅 Duração:</strong> 30 dias (1 mês), de acordo com
+            a opção adquirida.
+        </div>
 
-        <p>
-            Válido por <strong>30 dias (1 mês)</strong> de acordo
-            com a opção adquirida.
-        </p>
+        <div class="info-item">
+            <strong>🎥 Tutorial:</strong> acompanha vídeo simples e rápido
+            com o passo a passo para utilização.
+        </div>
 
-        <p>
-            Uso de xCloud, Console, EA Play, Rockstar, Ubisoft,
-            Activision e Blizzard um por vez no acesso fornecido,
-            em qualquer opção adquirida.
-        </p>
+        <div class="info-item">
+            <strong>🎮 Acesso:</strong> xCloud, Console, EA Play, Rockstar,
+            Ubisoft, Activision e Blizzard, um por vez no acesso fornecido.
+        </div>
 
-        <p>
-            <strong>Suporte VIP:</strong> Atendimento disponível
-            durante todo o período da garantia.
-        </p>
+        <div class="info-item">
+            <strong>🛠️ Suporte VIP:</strong> atendimento disponível durante
+            todo o período da garantia.
+        </div>
 
-        <p>
-            Não inclui benefícios Riot.
-        </p>
+        <div class="info-item">
+            <strong>⚠️ Não inclui:</strong> benefícios Riot.
+        </div>
 
-        <p>
-            Todas as opções são multiacesso.
-        </p>
+        <div class="info-item">
+            <strong>👥 Todas as opções são multiacesso.</strong>
+        </div>
 
-        <p>
-            Proibida a revenda de acesso.
-        </p>
+        <div class="info-item">
+            <strong>🚫 Proibida a revenda de acesso.</strong>
+        </div>
 
-        <p>
+        <div class="info-item">
             Verifique a elegibilidade do brinde no chat da sua compra.
-        </p>
+        </div>
 
     </div>
 
 
     <div class="footer">
-        © 2026 • Atendimento via Telegram
+        Atendimento e compras exclusivamente pelo Telegram
     </div>
 
 </div>
 
 </body>
 </html>
+```
